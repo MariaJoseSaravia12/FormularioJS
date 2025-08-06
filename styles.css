@@ -1,0 +1,53 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Arial", sans-serif;
+  font-size: 1em;
+}
+body {
+  padding: 3em;
+  margin: 2em;
+    
+}
+
+h1,
+h2 {
+  color: #082c8d;
+  text-shadow: #0d0d0e 1px 1px 2px;
+}
+p {
+  color: #082c8d;
+  font-size: 0.9em;
+}
+.form-label {
+  font-weight: bold;
+  color: #082c8d;
+}
+.campo-invalido {
+  border: 2px solid red;
+}
+.invalid-feedback {
+  color: red;
+  display: none;
+  font-size: 0.9em;
+}
+#graciasMensaje {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+  padding: 2rem 3rem;
+  background-color: #9eee8e;
+  color: #161557;
+  border: 2px double #044d0a;
+  border-radius: 10px;
+  font-size: 2rem;
+  text-align: center;
+  display: none; /* Oculto por defecto */
+}
+.btn-outline-success:active {
+  transform: translate(2px, 2px);
+  scale: 0.98;
+}
